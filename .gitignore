@@ -1,0 +1,7 @@
+temp/
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.log
+results_history.json
