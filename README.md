@@ -137,5 +137,5 @@ Previously analyzed videos are cached and can be revisited from the **History** 
 ## Notes
 
 - Inference is CPU-bound and takes **3–10 minutes** per video depending on resolution and length. This is expected behavior.
-- The classification history is stored locally in `results_history.json`. On cloud deployments (e.g., HuggingFace Spaces), this file resets on container restart.
+- The classification history is stored locally in `results_history.json`. On HuggingFace Spaces, history is persisted to a private HF Dataset repo so it survives container restarts. Recap frame images are ephemeral on HF Spaces (they exist only during the current session).
 - Mock mode is available for UI demonstration without running actual inference.
