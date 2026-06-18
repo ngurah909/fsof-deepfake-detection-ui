@@ -186,7 +186,7 @@ def _show_recap_dialog(video_hash: str) -> None:
         st.markdown("**Sample frames with facial landmarks**")
         cols = st.columns(len(frame_paths))
         for col, fp in zip(cols, frame_paths):
-            col.image(fp, use_column_width=True)
+            col.image(fp, use_container_width=True)
         st.caption("Green dots = 68 facial landmarks · Blue box = face bounding box")
 
     if res.get("probabilities"):
